@@ -2,6 +2,8 @@
 # ConnectHub - Social Media Platform 🚀
 
 A lightweight, modern social media application built with vanilla HTML, CSS, and JavaScript. Connect with users, share your thoughts, and engage with a vibrant community.
+How to run
+On the index.html open with the live server
 
 
 ## 🎯 About ConnectHub
