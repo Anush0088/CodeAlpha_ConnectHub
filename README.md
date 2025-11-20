@@ -288,7 +288,7 @@ This project is open source and available under the **MIT License**.
 
 ## 📞 Support & Contact
 
-- 📧 Email: karanapuanush@gmail.com
+- 📧 Email: anush.23bai11008@vitbhopal.ac.in
 - 🐙 GitHub:[@Anush0088] https://github.com/Anush0088
 -  linkedin:[Anush Karanapu] https://www.linkedin.com/in/anush-karanapu-043174290?utm_source=share&utm_campaign=share_via&utm_content=profile&utm_medium=ios_app
 
